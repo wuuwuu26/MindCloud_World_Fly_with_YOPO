@@ -117,7 +117,7 @@ flowchart TD
         direction LR
         Track --> Probe{"⑪ Ray ring detects<br/>a near obstacle ?<br/>horizontal 360°<br/>+ ground/roof clearance<br/>+ three altitude layers"}
         Probe -->|yes| Near{"⑫ Within 12 m of goal<br/>AND corridor clear ?"}
-        Probe -->|no| Zero["⑮ Correction zeroed · keep velTarget<br/>cruise floor tops up ≥ 12 m/s<br/>(> 5 m from goal, not arrived)<br/>approach governor √(2·a·(d−6))"]
+        Probe -->|no| Zero["⑮ Correction zeroed · keep velTarget<br/>cruise floor tops up ≥ 12 m/s<br/>(&gt; 5 m from goal, not arrived)<br/>approach governor √(2·a·(d−6))"]
         Near -->|yes| Converge["⑬ Convergence mode<br/>directional detour zeroed (rep/tan/vGo)<br/>brake fully open · vSafe + collision only<br/>converge straight onto the goal"]
         Near -->|no| Field["⑭ Geometric reactive correction (overrides YOPO ff)<br/>rep push-away · tan detour · vGo footprint<br/>vRep clearing · upPush lift<br/>vSafe floor · brake + close-gate"]
         Converge --> Synth["⑯ Compose final velocity command<br/>= velTarget + ray correction"]
