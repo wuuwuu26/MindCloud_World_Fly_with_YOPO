@@ -126,7 +126,7 @@ flowchart TD
     end
     class Probe,Near,Converge,Field,Zero,Synth ray;
 
-    Synth --> Arrive{"⑰ Arrival latched (yopoArrived) ?<br/>server 2 m verdict (latched in main.js)<br/>OR client < 6 m distance pre-lock<br/>released only when > 6 m from goal"}
+    Synth --> Arrive{"⑰ Arrival latched (yopoArrived) ?<br/>server 2 m verdict (latched in main.js)<br/>OR client &lt; 6 m distance pre-lock<br/>released only when &gt; 6 m from goal"}
     Arrive -->|no| YIN
     Arrive -->|yes| End(["⑱ Hold at the goal<br/>position-hold PD · replanning stops<br/>ray layer still backstops<br/>(push zeroed · brake + vSafe active)"])
     class Arrive dec;
